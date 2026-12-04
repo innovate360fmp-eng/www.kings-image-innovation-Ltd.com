@@ -1,0 +1,21 @@
+HOW TO ADD A WEEK'S LESSONS TO THE STUDENT PORTAL
+--------------------------------------------------
+1. Copy everything below the line into a new file named week-02.html (week-03.html, week-04.html ... up to week-12.html).
+2. Edit the words, then upload the file to GitHub (Add file > Upload files).
+3. Open config.json and set "weeksReleased" to the week number you want students to see (for example 2).
+That's it. The lessons appear under that week in "Classes & Materials". Delete nothing else.
+You may use any pictures or videos you upload to GitHub, for example <img src="my-photo.jpg"> or <video controls src="my-video.mp4"></video>.
+Write plain HTML only. Do NOT add <html>, <head> or <body> tags.
+--------------------------------------------------
+<h3>Tuesday: Theory</h3>
+<p>Write the lesson notes here.</p>
+<ul><li>Point one</li><li>Point two</li></ul>
+
+<h3>Wednesday: Practical</h3>
+<p>Describe the practical. Add a picture:</p>
+<img src="my-photo.jpg" alt="Describe the picture">
+
+<h3>Thursday: Project</h3>
+<p>Describe the project.</p>
+<video controls preload="metadata" src="my-video.mp4"></video>
+<p><a href="my-slides.pdf" target="_blank">Download the slides (PDF)</a></p>
